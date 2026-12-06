@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T02:27:24.713936+00:00",
+  "generated_utc": "2026-12-06T01:41:51.609211+00:00",
   "providers": [
     {
       "name": "muse",
@@ -131,7 +131,7 @@
     "no_deployment": true
   },
   "assets": {
-    "geosite.dat": "cb752e45b58fa778d0aa8bb9307816dec226d7233e66fe96bf2e9a764bfe8cff",
+    "geosite.dat": "9fde3330675fba571ffce6fc929e56dbbc066ca0da486a58830d19753fd64343",
     "geoip.dat": "0be75c72e15900f9c855bb64fcfb92af821db8b2053a5803b31291b3b02164bd"
   }
 }
